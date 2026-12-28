@@ -1,0 +1,24 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Tomcat configuration
+setenv.sh
+*.class
+
+# Backups and temporary files
+*.backup
+*.bak
+*.tmp
+*.log
+
+# AWS credentials and private keys
+.aws/
+*.pem
+*.key
+credentials
+
+# IDE files
+.vscode/
+.idea/
